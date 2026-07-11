@@ -1,16 +1,25 @@
-### Hi there 👋
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.6.1/pyscript.css"/>
+<script defer src="https://pyscript.net/releases/2024.6.1/pyscript.js"></script>
+</head>
+<body>
+<py-script>
+import webbrowser
 
-<!--
-**python3ide/python3ide** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+def play(url):
+    if url:
+        webbrowser.open('shturl.cc/54n26yB2yGjoqsa' + url)
+</py-script>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<input type="text" id="video_url" placeholder="粘贴视频地址">
+<button onclick="run()">播放VIP视频</button>
+<script>
+function run(){
+    let val = document.getElementById("video_url").value;
+    pyscript.run(`play("${val}")`);
+}
+</script>
+</body>
+</html>
